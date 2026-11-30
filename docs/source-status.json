@@ -1,610 +1,613 @@
 {
-  "generatedAt": "2026-11-23T17:16:59.646Z",
-  "elapsedMs": 19425,
+  "generatedAt": "2026-11-30T18:15:54.885Z",
+  "elapsedMs": 16661,
   "counts": {
     "cloudflare": 23,
-    "healthy": 56,
-    "timeout": 1,
-    "error": 2
+    "healthy": 53,
+    "timeout": 2,
+    "error": 4
   },
   "sources": {
     "arya-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 1688,
-      "lastChecked": "2026-11-23T17:16:40.226Z",
+      "responseTime": 607,
+      "lastChecked": "2026-11-30T18:15:38.231Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "asmodeus-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2189,
-      "lastChecked": "2026-11-23T17:16:40.226Z",
+      "responseTime": 2019,
+      "lastChecked": "2026-11-30T18:15:38.232Z",
       "circuit": "closed"
     },
     "asurascan": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2463,
-      "lastChecked": "2026-11-23T17:16:40.224Z",
+      "responseTime": 1786,
+      "lastChecked": "2026-11-30T18:15:38.229Z",
       "circuit": "closed"
     },
     "athrea-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 963,
-      "lastChecked": "2026-11-23T17:16:40.227Z",
+      "responseTime": 883,
+      "lastChecked": "2026-11-30T18:15:38.232Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "atsumoe": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 1693,
-      "lastChecked": "2026-11-23T17:16:40.227Z",
+      "responseTime": 927,
+      "lastChecked": "2026-11-30T18:15:38.233Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "baetoon": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2550,
-      "lastChecked": "2026-11-23T17:16:41.052Z",
+      "responseTime": 1257,
+      "lastChecked": "2026-11-30T18:15:38.803Z",
       "circuit": "closed"
     },
     "chikari": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 363,
-      "lastChecked": "2026-11-23T17:16:41.190Z",
+      "responseTime": 673,
+      "lastChecked": "2026-11-30T18:15:38.838Z",
       "circuit": "closed"
     },
     "comix": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 1147,
-      "lastChecked": "2026-11-23T17:16:40.225Z",
+      "responseTime": 1027,
+      "lastChecked": "2026-11-30T18:15:38.231Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "danke-furs-lesen": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 999,
-      "lastChecked": "2026-11-23T17:16:41.340Z",
+      "responseTime": 411,
+      "lastChecked": "2026-11-30T18:15:39.114Z",
       "circuit": "closed"
     },
     "demonicscans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 280,
-      "lastChecked": "2026-11-23T17:16:41.372Z",
+      "responseTime": 152,
+      "lastChecked": "2026-11-30T18:15:39.115Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "diva-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1557,
-      "lastChecked": "2026-11-23T17:16:41.553Z",
+      "responseTime": 1726,
+      "lastChecked": "2026-11-30T18:15:39.160Z",
       "circuit": "closed"
     },
     "drake-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2130,
-      "lastChecked": "2026-11-23T17:16:41.601Z",
+      "responseTime": 1395,
+      "lastChecked": "2026-11-30T18:15:39.258Z",
       "circuit": "closed"
     },
     "dynasty-reader": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1857,
-      "lastChecked": "2026-11-23T17:16:40.226Z",
+      "responseTime": 1450,
+      "lastChecked": "2026-11-30T18:15:38.231Z",
       "circuit": "closed"
     },
     "elf-toon": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 3647,
-      "lastChecked": "2026-11-23T17:16:41.652Z",
+      "responseTime": 1332,
+      "lastChecked": "2026-11-30T18:15:39.267Z",
       "circuit": "closed"
     },
     "eva-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2653,
-      "lastChecked": "2026-11-23T17:16:41.914Z",
+      "responseTime": 1850,
+      "lastChecked": "2026-11-30T18:15:39.511Z",
       "circuit": "closed"
     },
     "flamecomics": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 1115,
-      "lastChecked": "2026-11-23T17:16:40.225Z",
+      "responseTime": 884,
+      "lastChecked": "2026-11-30T18:15:38.230Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "galaxy-degen-scans": {
-      "status": "healthy",
-      "message": "Source is operational",
-      "responseTime": 7662,
-      "lastChecked": "2026-11-23T17:16:41.920Z",
+      "status": "timeout",
+      "message": "Galaxy Degen Scans did not finish within 15000ms",
+      "responseTime": 15001,
+      "lastChecked": "2026-11-30T18:15:39.525Z",
+      "errorCode": "UPSTREAM_TIMEOUT",
       "circuit": "closed"
     },
     "genz-toons": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1983,
-      "lastChecked": "2026-11-23T17:16:42.083Z",
+      "responseTime": 4786,
+      "lastChecked": "2026-11-30T18:15:39.681Z",
       "circuit": "closed"
     },
     "greed-scans": {
       "status": "timeout",
-      "message": "Greed Scans did not finish within 15000ms",
-      "responseTime": 15001,
-      "lastChecked": "2026-11-23T17:16:42.339Z",
+      "message": "greedscans.org did not respond within 4978ms",
+      "responseTime": 15000,
+      "lastChecked": "2026-11-30T18:15:39.884Z",
       "errorCode": "UPSTREAM_TIMEOUT",
       "circuit": "closed"
     },
     "hachirumi": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1695,
-      "lastChecked": "2026-11-23T17:16:42.415Z",
+      "responseTime": 2070,
+      "lastChecked": "2026-11-30T18:15:40.015Z",
       "circuit": "closed"
     },
     "hive-toon": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 336,
-      "lastChecked": "2026-11-23T17:16:42.446Z",
+      "responseTime": 411,
+      "lastChecked": "2026-11-30T18:15:40.060Z",
       "circuit": "closed"
     },
     "kappabeast": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1324,
-      "lastChecked": "2026-11-23T17:16:42.687Z",
+      "responseTime": 770,
+      "lastChecked": "2026-11-30T18:15:40.251Z",
       "circuit": "closed"
     },
     "kayn-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1199,
-      "lastChecked": "2026-11-23T17:16:42.782Z",
+      "responseTime": 1219,
+      "lastChecked": "2026-11-30T18:15:40.282Z",
       "circuit": "closed"
     },
     "kdt-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 439,
-      "lastChecked": "2026-11-23T17:16:43.110Z",
+      "responseTime": 410,
+      "lastChecked": "2026-11-30T18:15:40.471Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "kenscans": {
-      "status": "healthy",
-      "message": "Source is operational",
-      "responseTime": 2338,
-      "lastChecked": "2026-11-23T17:16:43.225Z",
+      "status": "error",
+      "message": "Could not reach api.kencomics.com",
+      "responseTime": 949,
+      "lastChecked": "2026-11-30T18:15:40.599Z",
+      "errorCode": "UPSTREAM_NETWORK_ERROR",
       "circuit": "closed"
     },
     "kero-scans": {
       "status": "error",
       "message": "Upstream responded with HTTP 404",
-      "responseTime": 10795,
-      "lastChecked": "2026-11-23T17:16:43.549Z",
+      "responseTime": 558,
+      "lastChecked": "2026-11-30T18:15:40.653Z",
       "errorCode": "UPSTREAM_HTTP_ERROR",
       "circuit": "closed"
     },
     "ks-group": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2630,
-      "lastChecked": "2026-11-23T17:16:43.602Z",
+      "responseTime": 3015,
+      "lastChecked": "2026-11-30T18:15:40.881Z",
       "circuit": "closed"
     },
     "kuramanga": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 756,
-      "lastChecked": "2026-11-23T17:16:43.731Z",
+      "responseTime": 863,
+      "lastChecked": "2026-11-30T18:15:40.887Z",
       "circuit": "closed"
     },
     "lagoonscans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 465,
-      "lastChecked": "2026-11-23T17:16:43.981Z",
+      "responseTime": 416,
+      "lastChecked": "2026-11-30T18:15:41.021Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "lhtranslation": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 197,
-      "lastChecked": "2026-11-23T17:16:44.011Z",
+      "responseTime": 396,
+      "lastChecked": "2026-11-30T18:15:41.211Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "lua-comic": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 147,
-      "lastChecked": "2026-11-23T17:16:44.066Z",
+      "responseTime": 78,
+      "lastChecked": "2026-11-30T18:15:41.361Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "luminare-translations": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 460,
-      "lastChecked": "2026-11-23T17:16:44.110Z",
+      "responseTime": 370,
+      "lastChecked": "2026-11-30T18:15:41.437Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "madarascans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1609,
-      "lastChecked": "2026-11-23T17:16:44.208Z",
+      "responseTime": 1431,
+      "lastChecked": "2026-11-30T18:15:41.439Z",
       "circuit": "closed"
     },
     "magus-manga": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 168,
-      "lastChecked": "2026-11-23T17:16:44.213Z",
+      "responseTime": 444,
+      "lastChecked": "2026-11-30T18:15:41.469Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "mangaball": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 160,
-      "lastChecked": "2026-11-23T17:16:44.381Z",
+      "responseTime": 111,
+      "lastChecked": "2026-11-30T18:15:41.501Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "mangacloud": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 470,
-      "lastChecked": "2026-11-23T17:16:44.446Z",
+      "responseTime": 395,
+      "lastChecked": "2026-11-30T18:15:41.548Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "mangadex": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1380,
-      "lastChecked": "2026-11-23T17:16:40.221Z",
+      "responseTime": 1659,
+      "lastChecked": "2026-11-30T18:15:38.225Z",
       "circuit": "closed"
     },
     "mangago": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1369,
-      "lastChecked": "2026-11-23T17:16:44.487Z",
+      "responseTime": 1340,
+      "lastChecked": "2026-11-30T18:15:41.607Z",
       "circuit": "closed"
     },
     "mangak": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1405,
-      "lastChecked": "2026-11-23T17:16:44.541Z",
+      "responseTime": 550,
+      "lastChecked": "2026-11-30T18:15:41.612Z",
       "circuit": "closed"
     },
     "mangakatana": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2220,
-      "lastChecked": "2026-11-23T17:16:40.226Z",
+      "responseTime": 2051,
+      "lastChecked": "2026-11-30T18:15:38.231Z",
       "circuit": "closed"
     },
     "mangaread": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 810,
-      "lastChecked": "2026-11-23T17:16:44.567Z",
+      "responseTime": 758,
+      "lastChecked": "2026-11-30T18:15:41.750Z",
       "circuit": "closed"
     },
     "mangasushi": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2902,
-      "lastChecked": "2026-11-23T17:16:44.570Z",
+      "responseTime": 3693,
+      "lastChecked": "2026-11-30T18:15:41.807Z",
       "circuit": "closed"
     },
     "mangataro": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 8830,
-      "lastChecked": "2026-11-23T17:16:44.916Z",
+      "responseTime": 8394,
+      "lastChecked": "2026-11-30T18:15:41.913Z",
       "circuit": "closed"
     },
     "manhuaplus": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 689,
-      "lastChecked": "2026-11-23T17:16:45.299Z",
+      "responseTime": 789,
+      "lastChecked": "2026-11-30T18:15:41.943Z",
       "circuit": "closed"
     },
     "manhuaus": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 633,
-      "lastChecked": "2026-11-23T17:16:45.377Z",
+      "responseTime": 817,
+      "lastChecked": "2026-11-30T18:15:42.085Z",
       "circuit": "closed"
     },
     "mgeko": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 801,
-      "lastChecked": "2026-11-23T17:16:45.563Z",
+      "responseTime": 592,
+      "lastChecked": "2026-11-30T18:15:42.162Z",
       "circuit": "closed"
     },
     "mist-scans": {
       "status": "error",
       "message": "Search returned no results for \"the\" or \"a\"",
-      "responseTime": 480,
-      "lastChecked": "2026-11-23T17:16:45.817Z",
+      "responseTime": 333,
+      "lastChecked": "2026-11-30T18:15:42.508Z",
       "errorCode": "UPSTREAM_ERROR",
       "circuit": "closed"
     },
     "mkissa": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 624,
-      "lastChecked": "2026-11-23T17:16:45.856Z",
+      "responseTime": 679,
+      "lastChecked": "2026-11-30T18:15:42.732Z",
       "circuit": "closed"
     },
     "novelcool": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1547,
-      "lastChecked": "2026-11-23T17:16:45.946Z",
+      "responseTime": 1364,
+      "lastChecked": "2026-11-30T18:15:42.754Z",
       "circuit": "closed"
     },
     "nyx-scans": {
-      "status": "healthy",
-      "message": "Source is operational",
-      "responseTime": 520,
-      "lastChecked": "2026-11-23T17:16:45.988Z",
+      "status": "error",
+      "message": "api.nyxscans.com redirected too many times",
+      "responseTime": 1362,
+      "lastChecked": "2026-11-30T18:15:42.841Z",
+      "errorCode": "UPSTREAM_ERROR",
       "circuit": "closed"
     },
     "orion-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 647,
-      "lastChecked": "2026-11-23T17:16:46.010Z",
+      "responseTime": 523,
+      "lastChecked": "2026-11-30T18:15:42.870Z",
       "circuit": "closed"
     },
     "philia-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 159,
-      "lastChecked": "2026-11-23T17:16:46.233Z",
+      "responseTime": 87,
+      "lastChecked": "2026-11-30T18:15:42.902Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "project-suki": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 494,
-      "lastChecked": "2026-11-23T17:16:46.297Z",
+      "responseTime": 325,
+      "lastChecked": "2026-11-30T18:15:42.947Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "qi-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1158,
-      "lastChecked": "2026-11-23T17:16:46.364Z",
+      "responseTime": 1308,
+      "lastChecked": "2026-11-30T18:15:42.989Z",
       "circuit": "closed"
     },
     "rage-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 247,
-      "lastChecked": "2026-11-23T17:16:46.392Z",
+      "responseTime": 374,
+      "lastChecked": "2026-11-30T18:15:43.272Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "raven-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 354,
-      "lastChecked": "2026-11-23T17:16:46.480Z",
+      "responseTime": 56,
+      "lastChecked": "2026-11-30T18:15:43.393Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "rd-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1961,
-      "lastChecked": "2026-11-23T17:16:46.508Z",
+      "responseTime": 1148,
+      "lastChecked": "2026-11-30T18:15:43.411Z",
       "circuit": "closed"
     },
     "reimanga": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 3152,
-      "lastChecked": "2026-11-23T17:16:46.639Z",
+      "responseTime": 481,
+      "lastChecked": "2026-11-30T18:15:43.449Z",
       "circuit": "closed"
     },
     "rinko-comics": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1330,
-      "lastChecked": "2026-11-23T17:16:46.657Z",
+      "responseTime": 1242,
+      "lastChecked": "2026-11-30T18:15:43.646Z",
       "circuit": "closed"
     },
     "ritharscans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2997,
-      "lastChecked": "2026-11-23T17:16:46.791Z",
+      "responseTime": 2353,
+      "lastChecked": "2026-11-30T18:15:43.896Z",
       "circuit": "closed"
     },
     "rizz-fables": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2423,
-      "lastChecked": "2026-11-23T17:16:46.834Z",
+      "responseTime": 2760,
+      "lastChecked": "2026-11-30T18:15:43.930Z",
       "circuit": "closed"
     },
     "rokari-comics": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1493,
-      "lastChecked": "2026-11-23T17:16:47.472Z",
+      "responseTime": 1801,
+      "lastChecked": "2026-11-30T18:15:44.118Z",
       "circuit": "closed"
     },
     "roliascan": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 5299,
-      "lastChecked": "2026-11-23T17:16:47.493Z",
+      "responseTime": 947,
+      "lastChecked": "2026-11-30T18:15:44.203Z",
       "circuit": "closed"
     },
     "sana-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 581,
-      "lastChecked": "2026-11-23T17:16:47.522Z",
+      "responseTime": 436,
+      "lastChecked": "2026-11-30T18:15:44.297Z",
       "circuit": "closed"
     },
     "scythe-scans": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 185,
-      "lastChecked": "2026-11-23T17:16:47.987Z",
+      "responseTime": 406,
+      "lastChecked": "2026-11-30T18:15:44.467Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "siren-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2273,
-      "lastChecked": "2026-11-23T17:16:48.103Z",
+      "responseTime": 2939,
+      "lastChecked": "2026-11-30T18:15:44.559Z",
       "circuit": "closed"
     },
     "spider-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1835,
-      "lastChecked": "2026-11-23T17:16:48.172Z",
+      "responseTime": 1339,
+      "lastChecked": "2026-11-30T18:15:44.733Z",
       "circuit": "closed"
     },
     "stonescape": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 946,
-      "lastChecked": "2026-11-23T17:16:48.469Z",
+      "responseTime": 585,
+      "lastChecked": "2026-11-30T18:15:44.873Z",
       "circuit": "closed"
     },
     "swarm": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1621,
-      "lastChecked": "2026-11-23T17:16:48.966Z",
+      "responseTime": 1079,
+      "lastChecked": "2026-11-30T18:15:44.888Z",
       "circuit": "closed"
     },
     "tcb-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2530,
-      "lastChecked": "2026-11-23T17:16:49.257Z",
+      "responseTime": 6502,
+      "lastChecked": "2026-11-30T18:15:45.150Z",
       "circuit": "closed"
     },
     "temple-scan": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 504,
-      "lastChecked": "2026-11-23T17:16:49.415Z",
+      "responseTime": 434,
+      "lastChecked": "2026-11-30T18:15:45.458Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "thunderscans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2624,
-      "lastChecked": "2026-11-23T17:16:49.582Z",
+      "responseTime": 3673,
+      "lastChecked": "2026-11-30T18:15:45.500Z",
       "circuit": "closed"
     },
     "topmanhua": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 228,
-      "lastChecked": "2026-11-23T17:16:49.788Z",
+      "responseTime": 361,
+      "lastChecked": "2026-11-30T18:15:45.892Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "valir-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 2085,
-      "lastChecked": "2026-11-23T17:16:49.791Z",
+      "responseTime": 2451,
+      "lastChecked": "2026-11-30T18:15:45.919Z",
       "circuit": "closed"
     },
     "violetscans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 3232,
-      "lastChecked": "2026-11-23T17:16:49.919Z",
+      "responseTime": 2526,
+      "lastChecked": "2026-11-30T18:15:45.967Z",
       "circuit": "closed"
     },
     "vortex-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 324,
-      "lastChecked": "2026-11-23T17:16:50.007Z",
+      "responseTime": 321,
+      "lastChecked": "2026-11-30T18:15:46.072Z",
       "circuit": "closed"
     },
     "webtoon": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 3000,
-      "lastChecked": "2026-11-23T17:16:40.225Z",
+      "responseTime": 3239,
+      "lastChecked": "2026-11-30T18:15:38.230Z",
       "circuit": "closed"
     },
     "webtoonclub": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 9630,
-      "lastChecked": "2026-11-23T17:16:50.016Z",
+      "responseTime": 1002,
+      "lastChecked": "2026-11-30T18:15:46.249Z",
       "circuit": "closed"
     },
     "weebcentral": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 828,
-      "lastChecked": "2026-11-23T17:16:40.224Z",
+      "responseTime": 575,
+      "lastChecked": "2026-11-30T18:15:38.228Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     },
     "writers'-scans": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 632,
-      "lastChecked": "2026-11-23T17:16:50.331Z",
+      "responseTime": 2056,
+      "lastChecked": "2026-11-30T18:15:46.253Z",
       "circuit": "closed"
     },
     "xcomic": {
       "status": "healthy",
       "message": "Source is operational",
-      "responseTime": 1961,
-      "lastChecked": "2026-11-23T17:16:50.376Z",
+      "responseTime": 1654,
+      "lastChecked": "2026-11-30T18:15:46.393Z",
       "circuit": "closed"
     },
     "yaksha-comics": {
       "status": "cloudflare",
       "message": "Cloudflare / anti-bot protection detected",
-      "responseTime": 228,
-      "lastChecked": "2026-11-23T17:16:50.587Z",
+      "responseTime": 431,
+      "lastChecked": "2026-11-30T18:15:46.690Z",
       "errorCode": "UPSTREAM_BLOCKED",
       "circuit": "closed"
     }
